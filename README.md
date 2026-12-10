@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 
 Hello there ![image](951.jpg)
 
-Here is a link to ![Talks](https://github.com/Oraclia/Oraclia/blob/main/Talks.md)
+Here is a link to [Talks](https://github.com/Oraclia/Oraclia/blob/main/Talks.md)
